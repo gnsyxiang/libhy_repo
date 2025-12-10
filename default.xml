@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="xia" fetch="file:///home/uos/xia/git/" />
+
+    <default remote="xia" revision="dev" sync-j="4" />
+
+    <project path="libhy_com"       name="libhy_com" />
+
+    <project path="libhy_os_type"   name="libhy_os_type" />
+    <project path="libhy_os"        name="libhy_os" />
+    <project path="libhy_log"       name="libhy_log" />
+    <project path="libhy_utils"     name="libhy_utils" />
+</manifest>
+
